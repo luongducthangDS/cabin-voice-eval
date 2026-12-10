@@ -1,0 +1,18 @@
+{"text":"bật điều hòa phía trước","intent":"climate.power"}
+{"text":"cho tôi mở máy lạnh","intent":"climate.power"}
+{"text":"ngắt làm mát trong khoang","intent":"climate.power"}
+{"text":"tăng nhiệt lên một độ","intent":"climate.temperature"}
+{"text":"đặt khoang lái ở 22 độ","intent":"climate.temperature"}
+{"text":"cho mát hơn chút","intent":"climate.temperature"}
+{"text":"quạt nhẹ đi một nấc","intent":"fan.adjust"}
+{"text":"cho gió to lên","intent":"fan.adjust"}
+{"text":"cho mạnh thêm tí","intent":"fan.adjust"}
+{"text":"tạm ngưng bài này","intent":"media.pause"}
+{"text":"cho dừng nhạc một lát","intent":"media.pause"}
+{"text":"khoan phát tiếp","intent":"media.pause"}
+{"text":"bài đang nghe tên gì","intent":"media.title"}
+{"text":"đọc tên bài đang phát","intent":"media.title"}
+{"text":"đây là ca khúc nào","intent":"media.title"}
+{"text":"bỏ lệnh mở nhạc đi","intent":"media.cancel"}
+{"text":"không phát bài nào cả","intent":"media.cancel"}
+{"text":"hủy việc bật nhạc","intent":"media.cancel"}

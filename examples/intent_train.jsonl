@@ -1,0 +1,24 @@
+{"text":"mở điều hòa","intent":"climate.power"}
+{"text":"tắt máy lạnh đi","intent":"climate.power"}
+{"text":"bật máy lạnh lên","intent":"climate.power"}
+{"text":"ngắt điều hòa giúp mình","intent":"climate.power"}
+{"text":"đặt điều hòa ở 23 độ","intent":"climate.temperature"}
+{"text":"giảm nhiệt độ xuống","intent":"climate.temperature"}
+{"text":"chỉnh nhiệt lên 25 độ","intent":"climate.temperature"}
+{"text":"cho lạnh thêm hai độ","intent":"climate.temperature"}
+{"text":"tăng tốc độ quạt","intent":"fan.adjust"}
+{"text":"giảm quạt xuống một nấc","intent":"fan.adjust"}
+{"text":"đổi mức gió","intent":"fan.adjust"}
+{"text":"quạt mạnh thêm đi","intent":"fan.adjust"}
+{"text":"tạm dừng bài hát","intent":"media.pause"}
+{"text":"ngừng phát nhạc","intent":"media.pause"}
+{"text":"dừng bài đang phát","intent":"media.pause"}
+{"text":"tạm ngưng nhạc đi","intent":"media.pause"}
+{"text":"đang phát bài gì","intent":"media.title"}
+{"text":"cho biết tên bài hát","intent":"media.title"}
+{"text":"nhạc này tên gì","intent":"media.title"}
+{"text":"tên bản nhạc hiện tại","intent":"media.title"}
+{"text":"đừng mở nhạc","intent":"media.cancel"}
+{"text":"không cần bật nhạc","intent":"media.cancel"}
+{"text":"hủy yêu cầu phát nhạc","intent":"media.cancel"}
+{"text":"đừng bật bài hát nữa","intent":"media.cancel"}

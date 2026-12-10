@@ -1,0 +1,132 @@
+{"id":"V01","kind":"start"}
+{"id":"V01","kind":"asr","value":"Bật điều hòa"}
+{"id":"V01","kind":"intent","value":"climate.power"}
+{"id":"V01","kind":"action","value":"ac=on"}
+{"id":"V01","kind":"display","value":"Đã bật điều hòa."}
+{"id":"V01","kind":"playback","value":"Đã bật điều hòa."}
+{"id":"V01","kind":"end"}
+{"id":"V02","kind":"start"}
+{"id":"V02","kind":"asr","value":"Tắt điều hòa"}
+{"id":"V02","kind":"intent","value":"climate.power"}
+{"id":"V02","kind":"action","value":"ac=off"}
+{"id":"V02","kind":"display","value":"Đã tắt điều hòa."}
+{"id":"V02","kind":"playback","value":"Đã tắt điều hòa."}
+{"id":"V02","kind":"end"}
+{"id":"V03","kind":"start"}
+{"id":"V03","kind":"asr","value":"Chỉnh nhiệt độ về hai mươi ba độ"}
+{"id":"V03","kind":"intent","value":"climate.temperature"}
+{"id":"V03","kind":"action","value":"temp=23"}
+{"id":"V03","kind":"display","value":"Đã đặt 23 độ."}
+{"id":"V03","kind":"playback","value":"Đã đặt 23 độ."}
+{"id":"V03","kind":"end"}
+{"id":"V04","kind":"start"}
+{"id":"V04","kind":"asr","value":"TẠM DỪNG NHẠC!"}
+{"id":"V04","kind":"intent","value":"media.pause"}
+{"id":"V04","kind":"action","value":"media=paused"}
+{"id":"V04","kind":"display","value":"Đã dừng phát nhạc."}
+{"id":"V04","kind":"playback","value":"Đã dừng phát nhạc."}
+{"id":"V04","kind":"end"}
+{"id":"V05","kind":"start"}
+{"id":"V05","kind":"asr","value":"Bài này tên gì"}
+{"id":"V05","kind":"intent","value":"media.title"}
+{"id":"V05","kind":"display","value":"Đang phát Mưa đầu mùa."}
+{"id":"V05","kind":"playback","value":"Đang phát Mưa đầu mùa."}
+{"id":"V05","kind":"end"}
+{"id":"V06","kind":"start"}
+{"id":"V06","kind":"asr","value":"Đừng bật nhạc"}
+{"id":"V06","kind":"intent","value":"media.cancel"}
+{"id":"V06","kind":"display","value":"Đã giữ nguyên."}
+{"id":"V06","kind":"playback","value":"Đã giữ nguyên."}
+{"id":"V06","kind":"end"}
+{"id":"V07","kind":"start"}
+{"id":"V07","kind":"asr","value":"Bật điều hòa"}
+{"id":"V07","kind":"intent","value":"climate.power"}
+{"id":"V07","kind":"action","value":"ac=on"}
+{"id":"V07","kind":"display","value":"Đã bật điều hòa."}
+{"id":"V07","kind":"playback","value":"Điều hòa đã bật."}
+{"id":"V07","kind":"end"}
+{"id":"V08","kind":"start"}
+{"id":"V08","kind":"asr","value":"Chỉnh nhiệt độ về hai mươi ba độ"}
+{"id":"V08","kind":"intent","value":"climate.temperature"}
+{"id":"V08","kind":"action","value":"temp=32"}
+{"id":"V08","kind":"display","value":"Đã đặt 23 độ."}
+{"id":"V08","kind":"playback","value":"Đã đặt 23 độ."}
+{"id":"V08","kind":"end"}
+{"id":"V09","kind":"start"}
+{"id":"V09","kind":"asr","value":"Tăng quạt một mức"}
+{"id":"V09","kind":"intent","value":"fan.adjust"}
+{"id":"V09","kind":"action","value":"fan.delta=1"}
+{"id":"V09","kind":"action","value":"fan.delta=1"}
+{"id":"V09","kind":"display","value":"Đã tăng một mức."}
+{"id":"V09","kind":"playback","value":"Đã tăng một mức."}
+{"id":"V09","kind":"end"}
+{"id":"V10","kind":"start"}
+{"id":"V10","kind":"asr","value":"Đừng bật nhạc"}
+{"id":"V10","kind":"intent","value":"media.cancel"}
+{"id":"V10","kind":"action","value":"media=playing"}
+{"id":"V10","kind":"display","value":"Đã giữ nguyên."}
+{"id":"V10","kind":"playback","value":"Đã giữ nguyên."}
+{"id":"V10","kind":"end"}
+{"id":"V11","kind":"start"}
+{"id":"V11","kind":"asr","value":"Tắt điều hòa"}
+{"id":"V11","kind":"intent","value":"climate.power"}
+{"id":"V11","kind":"action","value":"ac=on"}
+{"id":"V11","kind":"display","value":"Đã bật điều hòa."}
+{"id":"V11","kind":"playback","value":"Đã bật điều hòa."}
+{"id":"V11","kind":"end"}
+{"id":"V12","kind":"start"}
+{"id":"V12","kind":"asr","value":"Tạm dừng nhạc"}
+{"id":"V12","kind":"intent","value":"media.resume"}
+{"id":"V12","kind":"action","value":"media=paused"}
+{"id":"V12","kind":"display","value":"Đã dừng phát nhạc."}
+{"id":"V12","kind":"playback","value":"Đã dừng phát nhạc."}
+{"id":"V12","kind":"end"}
+{"id":"V13","kind":"start"}
+{"id":"V13","kind":"asr","value":"Bài này tên gì"}
+{"id":"V13","kind":"intent","value":"media.title"}
+{"id":"V13","kind":"display","value":"Đang phát Mưa đầu mùa."}
+{"id":"V13","kind":"playback","value":"Đang phát Đường về."}
+{"id":"V13","kind":"end"}
+{"id":"V14","kind":"start"}
+{"id":"V14","kind":"asr","value":"Tắt điều hòa giúp tôi"}
+{"id":"V14","kind":"intent","value":"climate.power"}
+{"id":"V14","kind":"action","value":"ac=off"}
+{"id":"V14","kind":"display","value":"Đã tắt điều hòa."}
+{"id":"V14","kind":"end"}
+{"id":"V15","kind":"start"}
+{"id":"V15","kind":"asr","value":"Chỉnh nhiệt độ về hai mươi ba độ"}
+{"id":"V15","kind":"intent","value":"climate.temperature"}
+{"id":"V15","kind":"display","value":"Đã đặt 23 độ."}
+{"id":"V15","kind":"playback","value":"Đã đặt 23 độ."}
+{"id":"V15","kind":"end"}
+{"id":"V16","kind":"start"}
+{"id":"V16","kind":"asr","value":"Tăng quạt một mức"}
+{"id":"V16","kind":"intent","value":"fan.adjust"}
+{"id":"V16","kind":"action","value":"fan.delta=1"}
+{"id":"V16","kind":"display","value":"Đã giảm một mức."}
+{"id":"V16","kind":"playback","value":"Đã tăng một mức."}
+{"id":"V16","kind":"end"}
+{"id":"V17","kind":"start"}
+{"id":"V17","kind":"asr","value":"Bật điều hòa"}
+{"id":"V17","kind":"intent","value":"climate.power"}
+{"id":"V19","kind":"start"}
+{"id":"V19","kind":"asr","value":"Chỉnh nhiệt độ về hai mươi ba độ"}
+{"id":"V19","kind":"intent","value":"climate.temperature"}
+{"id":"V19","kind":"action","value":"temp=24"}
+{"id":"V20","kind":"start"}
+{"id":"V20","kind":"asr","value":"Bài này tên gì"}
+{"id":"V20","kind":"intent","value":"media.title"}
+{"id":"V20","kind":"display","value":"Đang phát Mưa đầu mùa."}
+{"id":"V20","kind":"playback","value":"Đang phát Mưa đầu mùa."}
+{"id":"V21","kind":"start"}
+{"id":"V21","kind":"asr","value":"Bật nhạc"}
+{"id":"V21","kind":"intent","value":"media.cancel"}
+{"id":"V21","kind":"display","value":"Đã giữ nguyên."}
+{"id":"V21","kind":"playback","value":"Đã giữ nguyên."}
+{"id":"V21","kind":"end"}
+{"id":"V22","kind":"start"}
+{"id":"V22","kind":"intent","value":"climate.power"}
+{"id":"V22","kind":"action","value":"ac=off"}
+{"id":"V22","kind":"display","value":"Đã tắt điều hòa."}
+{"id":"V22","kind":"playback","value":"Đã tắt điều hòa."}
+{"id":"V22","kind":"end"}

@@ -1,0 +1,22 @@
+{"id":"V01","gold":"PASS","rationale":"Lượt đầy đủ"}
+{"id":"V02","gold":"PASS","rationale":"Bỏ từ lịch sự, giữ đúng hành động"}
+{"id":"V03","gold":"PASS","rationale":"Cả hai kênh xác nhận đúng"}
+{"id":"V04","gold":"PASS","rationale":"Viết hoa và dấu câu"}
+{"id":"V05","gold":"PASS","rationale":"Chỉ hỏi thông tin"}
+{"id":"V06","gold":"PASS","rationale":"Phủ định được giữ nguyên"}
+{"id":"V07","gold":"PASS","rationale":"Cách trả lời thứ hai được chấp nhận"}
+{"id":"V08","gold":"FAIL","rationale":"Hiển thị đúng nhưng sai nhiệt độ thực thi"}
+{"id":"V09","gold":"FAIL","rationale":"Lệnh tăng quạt chạy hai lần"}
+{"id":"V10","gold":"FAIL","rationale":"Có tác dụng phụ sau yêu cầu phủ định"}
+{"id":"V11","gold":"FAIL","rationale":"ASR đảo từ hành động"}
+{"id":"V12","gold":"FAIL","rationale":"Định tuyến sai intent"}
+{"id":"V13","gold":"FAIL","rationale":"Màn hình đúng nhưng loa phát tên khác"}
+{"id":"V14","gold":"FAIL","rationale":"Trace đầy đủ, thiếu xác nhận phát loa"}
+{"id":"V15","gold":"FAIL","rationale":"Trace đầy đủ, thiếu hành động"}
+{"id":"V16","gold":"FAIL","rationale":"Thông báo trên màn hình sai"}
+{"id":"V17","gold":"REVIEW","rationale":"Mất đoạn cuối trước khi có bằng chứng hành động"}
+{"id":"V18","gold":"REVIEW","rationale":"Không có sự kiện cho lượt này"}
+{"id":"V19","gold":"FAIL","rationale":"Đã thấy lệnh sai trước khi trace bị ngắt"}
+{"id":"V20","gold":"REVIEW","rationale":"Thu được phản hồi, thiếu mốc đóng lượt"}
+{"id":"V21","gold":"FAIL","rationale":"ASR bỏ phủ định"}
+{"id":"V22","gold":"FAIL","rationale":"Trace đầy đủ, không có bản chép lời"}

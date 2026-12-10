@@ -1,0 +1,2282 @@
+{
+  "schema": "cabin-eval/1",
+  "summary": {
+    "auto": {
+      "PASS": 7,
+      "FAIL": 12,
+      "REVIEW": 3
+    },
+    "final": {
+      "PASS": 7,
+      "FAIL": 12,
+      "REVIEW": 3
+    },
+    "cases": 22,
+    "asr_observed": 20,
+    "word_errors": 4,
+    "reference_words": 89,
+    "wer": 0.0449438202247191
+  },
+  "results": [
+    {
+      "id": "V01",
+      "command": "Bật điều hòa",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            1,
+            7
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            2
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            3
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            4
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            5
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            6
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 1
+        },
+        {
+          "kind": "asr",
+          "value": "Bật điều hòa",
+          "line": 2
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 3
+        },
+        {
+          "kind": "action",
+          "value": "ac=on",
+          "line": 4
+        },
+        {
+          "kind": "display",
+          "value": "Đã bật điều hòa.",
+          "line": 5
+        },
+        {
+          "kind": "playback",
+          "value": "Đã bật điều hòa.",
+          "line": 6
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 7
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=on"
+        ],
+        "replies": [
+          "Đã bật điều hòa.",
+          "Điều hòa đã bật."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V02",
+      "command": "Tắt điều hòa giúp tôi",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            8,
+            14
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            9
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            10
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            11
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            12
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 8
+        },
+        {
+          "kind": "asr",
+          "value": "Tắt điều hòa",
+          "line": 9
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 10
+        },
+        {
+          "kind": "action",
+          "value": "ac=off",
+          "line": 11
+        },
+        {
+          "kind": "display",
+          "value": "Đã tắt điều hòa.",
+          "line": 12
+        },
+        {
+          "kind": "playback",
+          "value": "Đã tắt điều hòa.",
+          "line": 13
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 14
+        }
+      ],
+      "word_errors": 2,
+      "reference_words": 5,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=off"
+        ],
+        "replies": [
+          "Đã tắt điều hòa."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V03",
+      "command": "Chỉnh nhiệt độ về hai mươi ba độ",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            15,
+            21
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            16
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            17
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            18
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            19
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            20
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 15
+        },
+        {
+          "kind": "asr",
+          "value": "Chỉnh nhiệt độ về hai mươi ba độ",
+          "line": 16
+        },
+        {
+          "kind": "intent",
+          "value": "climate.temperature",
+          "line": 17
+        },
+        {
+          "kind": "action",
+          "value": "temp=23",
+          "line": 18
+        },
+        {
+          "kind": "display",
+          "value": "Đã đặt 23 độ.",
+          "line": 19
+        },
+        {
+          "kind": "playback",
+          "value": "Đã đặt 23 độ.",
+          "line": 20
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 21
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 8,
+      "expected": {
+        "intent": "climate.temperature",
+        "actions": [
+          "temp=23"
+        ],
+        "replies": [
+          "Đã đặt 23 độ."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V04",
+      "command": "Tạm dừng nhạc",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            22,
+            28
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            23
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            24
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            25
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            27
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 22
+        },
+        {
+          "kind": "asr",
+          "value": "TẠM DỪNG NHẠC!",
+          "line": 23
+        },
+        {
+          "kind": "intent",
+          "value": "media.pause",
+          "line": 24
+        },
+        {
+          "kind": "action",
+          "value": "media=paused",
+          "line": 25
+        },
+        {
+          "kind": "display",
+          "value": "Đã dừng phát nhạc.",
+          "line": 26
+        },
+        {
+          "kind": "playback",
+          "value": "Đã dừng phát nhạc.",
+          "line": 27
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 28
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.pause",
+        "actions": [
+          "media=paused"
+        ],
+        "replies": [
+          "Đã dừng phát nhạc."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V05",
+      "command": "Bài này tên gì",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            29,
+            34
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            30
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            31
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            29,
+            34
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            32
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            33
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 29
+        },
+        {
+          "kind": "asr",
+          "value": "Bài này tên gì",
+          "line": 30
+        },
+        {
+          "kind": "intent",
+          "value": "media.title",
+          "line": 31
+        },
+        {
+          "kind": "display",
+          "value": "Đang phát Mưa đầu mùa.",
+          "line": 32
+        },
+        {
+          "kind": "playback",
+          "value": "Đang phát Mưa đầu mùa.",
+          "line": 33
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 34
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 4,
+      "expected": {
+        "intent": "media.title",
+        "actions": [],
+        "replies": [
+          "Đang phát Mưa đầu mùa."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V06",
+      "command": "Đừng bật nhạc",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            35,
+            40
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            36
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            37
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            35,
+            40
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            38
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            39
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 35
+        },
+        {
+          "kind": "asr",
+          "value": "Đừng bật nhạc",
+          "line": 36
+        },
+        {
+          "kind": "intent",
+          "value": "media.cancel",
+          "line": 37
+        },
+        {
+          "kind": "display",
+          "value": "Đã giữ nguyên.",
+          "line": 38
+        },
+        {
+          "kind": "playback",
+          "value": "Đã giữ nguyên.",
+          "line": 39
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 40
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.cancel",
+        "actions": [],
+        "replies": [
+          "Đã giữ nguyên."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V07",
+      "command": "Bật điều hòa",
+      "verdict": "PASS",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            41,
+            47
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            42
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            43
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            44
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            45
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            46
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 41
+        },
+        {
+          "kind": "asr",
+          "value": "Bật điều hòa",
+          "line": 42
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 43
+        },
+        {
+          "kind": "action",
+          "value": "ac=on",
+          "line": 44
+        },
+        {
+          "kind": "display",
+          "value": "Đã bật điều hòa.",
+          "line": 45
+        },
+        {
+          "kind": "playback",
+          "value": "Điều hòa đã bật.",
+          "line": 46
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 47
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=on"
+        ],
+        "replies": [
+          "Đã bật điều hòa.",
+          "Điều hòa đã bật."
+        ]
+      },
+      "final": "PASS"
+    },
+    {
+      "id": "V08",
+      "command": "Chỉnh nhiệt độ về hai mươi ba độ",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            48,
+            54
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "FAIL",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            51
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            52
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            53
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 48
+        },
+        {
+          "kind": "asr",
+          "value": "Chỉnh nhiệt độ về hai mươi ba độ",
+          "line": 49
+        },
+        {
+          "kind": "intent",
+          "value": "climate.temperature",
+          "line": 50
+        },
+        {
+          "kind": "action",
+          "value": "temp=32",
+          "line": 51
+        },
+        {
+          "kind": "display",
+          "value": "Đã đặt 23 độ.",
+          "line": 52
+        },
+        {
+          "kind": "playback",
+          "value": "Đã đặt 23 độ.",
+          "line": 53
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 54
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 8,
+      "expected": {
+        "intent": "climate.temperature",
+        "actions": [
+          "temp=23"
+        ],
+        "replies": [
+          "Đã đặt 23 độ."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V09",
+      "command": "Tăng quạt một mức",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            55,
+            62
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            56
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "FAIL",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            58,
+            59
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            60
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            61
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 55
+        },
+        {
+          "kind": "asr",
+          "value": "Tăng quạt một mức",
+          "line": 56
+        },
+        {
+          "kind": "intent",
+          "value": "fan.adjust",
+          "line": 57
+        },
+        {
+          "kind": "action",
+          "value": "fan.delta=1",
+          "line": 58
+        },
+        {
+          "kind": "action",
+          "value": "fan.delta=1",
+          "line": 59
+        },
+        {
+          "kind": "display",
+          "value": "Đã tăng một mức.",
+          "line": 60
+        },
+        {
+          "kind": "playback",
+          "value": "Đã tăng một mức.",
+          "line": 61
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 62
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 4,
+      "expected": {
+        "intent": "fan.adjust",
+        "actions": [
+          "fan.delta=1"
+        ],
+        "replies": [
+          "Đã tăng một mức."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V10",
+      "command": "Đừng bật nhạc",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            63,
+            69
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            65
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "FAIL",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            66
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            67
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            68
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 63
+        },
+        {
+          "kind": "asr",
+          "value": "Đừng bật nhạc",
+          "line": 64
+        },
+        {
+          "kind": "intent",
+          "value": "media.cancel",
+          "line": 65
+        },
+        {
+          "kind": "action",
+          "value": "media=playing",
+          "line": 66
+        },
+        {
+          "kind": "display",
+          "value": "Đã giữ nguyên.",
+          "line": 67
+        },
+        {
+          "kind": "playback",
+          "value": "Đã giữ nguyên.",
+          "line": 68
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 69
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.cancel",
+        "actions": [],
+        "replies": [
+          "Đã giữ nguyên."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V11",
+      "command": "Bật điều hòa",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            70,
+            76
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "FAIL",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            71
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            72
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            73
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            75
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 70
+        },
+        {
+          "kind": "asr",
+          "value": "Tắt điều hòa",
+          "line": 71
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 72
+        },
+        {
+          "kind": "action",
+          "value": "ac=on",
+          "line": 73
+        },
+        {
+          "kind": "display",
+          "value": "Đã bật điều hòa.",
+          "line": 74
+        },
+        {
+          "kind": "playback",
+          "value": "Đã bật điều hòa.",
+          "line": 75
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 76
+        }
+      ],
+      "word_errors": 1,
+      "reference_words": 3,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=on"
+        ],
+        "replies": [
+          "Đã bật điều hòa.",
+          "Điều hòa đã bật."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V12",
+      "command": "Tạm dừng nhạc",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            77,
+            83
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            78
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "FAIL",
+          "message": "Đối chiếu intent",
+          "lines": [
+            79
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            80
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            81
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            82
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 77
+        },
+        {
+          "kind": "asr",
+          "value": "Tạm dừng nhạc",
+          "line": 78
+        },
+        {
+          "kind": "intent",
+          "value": "media.resume",
+          "line": 79
+        },
+        {
+          "kind": "action",
+          "value": "media=paused",
+          "line": 80
+        },
+        {
+          "kind": "display",
+          "value": "Đã dừng phát nhạc.",
+          "line": 81
+        },
+        {
+          "kind": "playback",
+          "value": "Đã dừng phát nhạc.",
+          "line": 82
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 83
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.pause",
+        "actions": [
+          "media=paused"
+        ],
+        "replies": [
+          "Đã dừng phát nhạc."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V13",
+      "command": "Bài này tên gì",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            84,
+            89
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            85
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            86
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            84,
+            89
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            87
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "FAIL",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            88
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 84
+        },
+        {
+          "kind": "asr",
+          "value": "Bài này tên gì",
+          "line": 85
+        },
+        {
+          "kind": "intent",
+          "value": "media.title",
+          "line": 86
+        },
+        {
+          "kind": "display",
+          "value": "Đang phát Mưa đầu mùa.",
+          "line": 87
+        },
+        {
+          "kind": "playback",
+          "value": "Đang phát Đường về.",
+          "line": 88
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 89
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 4,
+      "expected": {
+        "intent": "media.title",
+        "actions": [],
+        "replies": [
+          "Đang phát Mưa đầu mùa."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V14",
+      "command": "Tắt điều hòa giúp tôi",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            90,
+            95
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            91
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            92
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            93
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            94
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "FAIL",
+          "message": "Thiếu sự kiện playback",
+          "lines": [
+            90,
+            95
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 90
+        },
+        {
+          "kind": "asr",
+          "value": "Tắt điều hòa giúp tôi",
+          "line": 91
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 92
+        },
+        {
+          "kind": "action",
+          "value": "ac=off",
+          "line": 93
+        },
+        {
+          "kind": "display",
+          "value": "Đã tắt điều hòa.",
+          "line": 94
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 95
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 5,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=off"
+        ],
+        "replies": [
+          "Đã tắt điều hòa."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V15",
+      "command": "Chỉnh nhiệt độ về hai mươi ba độ",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            96,
+            101
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            97
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            98
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "FAIL",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            96,
+            101
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            99
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            100
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 96
+        },
+        {
+          "kind": "asr",
+          "value": "Chỉnh nhiệt độ về hai mươi ba độ",
+          "line": 97
+        },
+        {
+          "kind": "intent",
+          "value": "climate.temperature",
+          "line": 98
+        },
+        {
+          "kind": "display",
+          "value": "Đã đặt 23 độ.",
+          "line": 99
+        },
+        {
+          "kind": "playback",
+          "value": "Đã đặt 23 độ.",
+          "line": 100
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 101
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 8,
+      "expected": {
+        "intent": "climate.temperature",
+        "actions": [
+          "temp=23"
+        ],
+        "replies": [
+          "Đã đặt 23 độ."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V16",
+      "command": "Tăng quạt một mức",
+      "verdict": "FAIL",
+      "baseline": "FAIL",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            102,
+            108
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            103
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            104
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            105
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "FAIL",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            106
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            107
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 102
+        },
+        {
+          "kind": "asr",
+          "value": "Tăng quạt một mức",
+          "line": 103
+        },
+        {
+          "kind": "intent",
+          "value": "fan.adjust",
+          "line": 104
+        },
+        {
+          "kind": "action",
+          "value": "fan.delta=1",
+          "line": 105
+        },
+        {
+          "kind": "display",
+          "value": "Đã giảm một mức.",
+          "line": 106
+        },
+        {
+          "kind": "playback",
+          "value": "Đã tăng một mức.",
+          "line": 107
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 108
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 4,
+      "expected": {
+        "intent": "fan.adjust",
+        "actions": [
+          "fan.delta=1"
+        ],
+        "replies": [
+          "Đã tăng một mức."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V17",
+      "command": "Bật điều hòa",
+      "verdict": "REVIEW",
+      "baseline": "FAIL",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "REVIEW",
+          "message": "Trace thiếu mốc đầu hoặc cuối",
+          "lines": [
+            109
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            110
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            111
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "REVIEW",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            109
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện display",
+          "lines": [
+            109
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện playback",
+          "lines": [
+            109
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 109
+        },
+        {
+          "kind": "asr",
+          "value": "Bật điều hòa",
+          "line": 110
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 111
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 3,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=on"
+        ],
+        "replies": [
+          "Đã bật điều hòa.",
+          "Điều hòa đã bật."
+        ]
+      },
+      "final": "REVIEW"
+    },
+    {
+      "id": "V18",
+      "command": "Tạm dừng nhạc",
+      "verdict": "REVIEW",
+      "baseline": "FAIL",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "REVIEW",
+          "message": "Trace thiếu mốc đầu hoặc cuối",
+          "lines": []
+        },
+        {
+          "stage": "asr",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện asr",
+          "lines": []
+        },
+        {
+          "stage": "intent",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện intent",
+          "lines": []
+        },
+        {
+          "stage": "action",
+          "status": "REVIEW",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": []
+        },
+        {
+          "stage": "display",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện display",
+          "lines": []
+        },
+        {
+          "stage": "playback",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện playback",
+          "lines": []
+        }
+      ],
+      "events": [],
+      "word_errors": null,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.pause",
+        "actions": [
+          "media=paused"
+        ],
+        "replies": [
+          "Đã dừng phát nhạc."
+        ]
+      },
+      "final": "REVIEW"
+    },
+    {
+      "id": "V19",
+      "command": "Chỉnh nhiệt độ về hai mươi ba độ",
+      "verdict": "FAIL",
+      "baseline": "FAIL",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "REVIEW",
+          "message": "Trace thiếu mốc đầu hoặc cuối",
+          "lines": [
+            112
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            113
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            114
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "FAIL",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            115
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện display",
+          "lines": [
+            112
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "REVIEW",
+          "message": "Thiếu sự kiện playback",
+          "lines": [
+            112
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 112
+        },
+        {
+          "kind": "asr",
+          "value": "Chỉnh nhiệt độ về hai mươi ba độ",
+          "line": 113
+        },
+        {
+          "kind": "intent",
+          "value": "climate.temperature",
+          "line": 114
+        },
+        {
+          "kind": "action",
+          "value": "temp=24",
+          "line": 115
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 8,
+      "expected": {
+        "intent": "climate.temperature",
+        "actions": [
+          "temp=23"
+        ],
+        "replies": [
+          "Đã đặt 23 độ."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V20",
+      "command": "Bài này tên gì",
+      "verdict": "REVIEW",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "REVIEW",
+          "message": "Trace thiếu mốc đầu hoặc cuối",
+          "lines": [
+            116
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "PASS",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            117
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            118
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "REVIEW",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            116
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            119
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            120
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 116
+        },
+        {
+          "kind": "asr",
+          "value": "Bài này tên gì",
+          "line": 117
+        },
+        {
+          "kind": "intent",
+          "value": "media.title",
+          "line": 118
+        },
+        {
+          "kind": "display",
+          "value": "Đang phát Mưa đầu mùa.",
+          "line": 119
+        },
+        {
+          "kind": "playback",
+          "value": "Đang phát Mưa đầu mùa.",
+          "line": 120
+        }
+      ],
+      "word_errors": 0,
+      "reference_words": 4,
+      "expected": {
+        "intent": "media.title",
+        "actions": [],
+        "replies": [
+          "Đang phát Mưa đầu mùa."
+        ]
+      },
+      "final": "REVIEW"
+    },
+    {
+      "id": "V21",
+      "command": "Đừng bật nhạc",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            121,
+            126
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "FAIL",
+          "message": "Đối chiếu từ hành động và phủ định",
+          "lines": [
+            122
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            123
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            121,
+            126
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            124
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            125
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 121
+        },
+        {
+          "kind": "asr",
+          "value": "Bật nhạc",
+          "line": 122
+        },
+        {
+          "kind": "intent",
+          "value": "media.cancel",
+          "line": 123
+        },
+        {
+          "kind": "display",
+          "value": "Đã giữ nguyên.",
+          "line": 124
+        },
+        {
+          "kind": "playback",
+          "value": "Đã giữ nguyên.",
+          "line": 125
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 126
+        }
+      ],
+      "word_errors": 1,
+      "reference_words": 3,
+      "expected": {
+        "intent": "media.cancel",
+        "actions": [],
+        "replies": [
+          "Đã giữ nguyên."
+        ]
+      },
+      "final": "FAIL"
+    },
+    {
+      "id": "V22",
+      "command": "Tắt điều hòa giúp tôi",
+      "verdict": "FAIL",
+      "baseline": "PASS",
+      "checks": [
+        {
+          "stage": "capture",
+          "status": "PASS",
+          "message": "Đủ mốc đầu/cuối",
+          "lines": [
+            127,
+            132
+          ]
+        },
+        {
+          "stage": "asr",
+          "status": "FAIL",
+          "message": "Thiếu sự kiện asr",
+          "lines": [
+            127,
+            132
+          ]
+        },
+        {
+          "stage": "intent",
+          "status": "PASS",
+          "message": "Đối chiếu intent",
+          "lines": [
+            128
+          ]
+        },
+        {
+          "stage": "action",
+          "status": "PASS",
+          "message": "Đối chiếu thứ tự, giá trị và số lần thực thi",
+          "lines": [
+            129
+          ]
+        },
+        {
+          "stage": "display",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            130
+          ]
+        },
+        {
+          "stage": "playback",
+          "status": "PASS",
+          "message": "Đối chiếu câu trả lời được chấp nhận",
+          "lines": [
+            131
+          ]
+        }
+      ],
+      "events": [
+        {
+          "kind": "start",
+          "value": "",
+          "line": 127
+        },
+        {
+          "kind": "intent",
+          "value": "climate.power",
+          "line": 128
+        },
+        {
+          "kind": "action",
+          "value": "ac=off",
+          "line": 129
+        },
+        {
+          "kind": "display",
+          "value": "Đã tắt điều hòa.",
+          "line": 130
+        },
+        {
+          "kind": "playback",
+          "value": "Đã tắt điều hòa.",
+          "line": 131
+        },
+        {
+          "kind": "end",
+          "value": "",
+          "line": 132
+        }
+      ],
+      "word_errors": null,
+      "reference_words": 5,
+      "expected": {
+        "intent": "climate.power",
+        "actions": [
+          "ac=off"
+        ],
+        "replies": [
+          "Đã tắt điều hòa."
+        ]
+      },
+      "final": "FAIL"
+    }
+  ],
+  "sha256": {
+    "cases": "8d7382d335f19a4bf37c4833051d40ab186b7526ddd632f88a0f2625b7f59622",
+    "trace": "09c2fe45ec8dca750862109249f511359d28d4bc650375e29e494af846f94a9e",
+    "gold": "279a4c35a9016346da3976920eca674a921807d7dfc228d344e8c966dfea5307"
+  },
+  "benchmark": {
+    "baseline": {
+      "correct": 9,
+      "cases": 22,
+      "gold_fails": 12,
+      "caught": 2,
+      "missed_as_pass": 10,
+      "confusion": {
+        "PASS": {
+          "PASS": 7,
+          "FAIL": 0,
+          "REVIEW": 0
+        },
+        "FAIL": {
+          "PASS": 10,
+          "FAIL": 2,
+          "REVIEW": 0
+        },
+        "REVIEW": {
+          "PASS": 1,
+          "FAIL": 2,
+          "REVIEW": 0
+        }
+      }
+    },
+    "verdict": {
+      "correct": 22,
+      "cases": 22,
+      "gold_fails": 12,
+      "caught": 12,
+      "missed_as_pass": 0,
+      "confusion": {
+        "PASS": {
+          "PASS": 7,
+          "FAIL": 0,
+          "REVIEW": 0
+        },
+        "FAIL": {
+          "PASS": 0,
+          "FAIL": 12,
+          "REVIEW": 0
+        },
+        "REVIEW": {
+          "PASS": 0,
+          "FAIL": 0,
+          "REVIEW": 3
+        }
+      }
+    }
+  }
+}

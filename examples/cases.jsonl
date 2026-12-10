@@ -1,0 +1,22 @@
+{"id":"V01","command":"Bật điều hòa","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa.","Điều hòa đã bật."]}
+{"id":"V02","command":"Tắt điều hòa giúp tôi","intent":"climate.power","actions":["ac=off"],"replies":["Đã tắt điều hòa."]}
+{"id":"V03","command":"Chỉnh nhiệt độ về hai mươi ba độ","intent":"climate.temperature","actions":["temp=23"],"replies":["Đã đặt 23 độ."]}
+{"id":"V04","command":"Tạm dừng nhạc","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"V05","command":"Bài này tên gì","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
+{"id":"V06","command":"Đừng bật nhạc","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"V07","command":"Bật điều hòa","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa.","Điều hòa đã bật."]}
+{"id":"V08","command":"Chỉnh nhiệt độ về hai mươi ba độ","intent":"climate.temperature","actions":["temp=23"],"replies":["Đã đặt 23 độ."]}
+{"id":"V09","command":"Tăng quạt một mức","intent":"fan.adjust","actions":["fan.delta=1"],"replies":["Đã tăng một mức."]}
+{"id":"V10","command":"Đừng bật nhạc","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"V11","command":"Bật điều hòa","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa.","Điều hòa đã bật."]}
+{"id":"V12","command":"Tạm dừng nhạc","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"V13","command":"Bài này tên gì","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
+{"id":"V14","command":"Tắt điều hòa giúp tôi","intent":"climate.power","actions":["ac=off"],"replies":["Đã tắt điều hòa."]}
+{"id":"V15","command":"Chỉnh nhiệt độ về hai mươi ba độ","intent":"climate.temperature","actions":["temp=23"],"replies":["Đã đặt 23 độ."]}
+{"id":"V16","command":"Tăng quạt một mức","intent":"fan.adjust","actions":["fan.delta=1"],"replies":["Đã tăng một mức."]}
+{"id":"V17","command":"Bật điều hòa","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa.","Điều hòa đã bật."]}
+{"id":"V18","command":"Tạm dừng nhạc","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"V19","command":"Chỉnh nhiệt độ về hai mươi ba độ","intent":"climate.temperature","actions":["temp=23"],"replies":["Đã đặt 23 độ."]}
+{"id":"V20","command":"Bài này tên gì","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
+{"id":"V21","command":"Đừng bật nhạc","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"V22","command":"Tắt điều hòa giúp tôi","intent":"climate.power","actions":["ac=off"],"replies":["Đã tắt điều hòa."]}

@@ -1,0 +1,44 @@
+# Cabin Voice Eval
+
+Bộ kiểm thử offline cho trợ lý giọng nói tiếng Việt trong khoang xe. Nếu người dùng yêu cầu 23 độ, màn hình hiện “Đã đặt 23 độ” nhưng bộ điều khiển nhận 32 độ, một bài test chỉ so câu trả lời sẽ cho qua. Mở ca **V08** trong [báo cáo demo](demo-report/report.html) để xem lệnh thực thi và dòng trace làm căn cứ đánh trượt.
+
+Dự án portfolio độc lập, viết mới bằng Python. Các câu lệnh, hành động mô phỏng, bản chép lời và nhãn demo đều được soạn riêng. Điểm vào là trace sự kiện theo lượt. Âm thanh, đồng hồ và trạng thái vật lý của xe nằm ngoài phép đo này.
+
+## Chạy demo
+
+Từ thư mục dự án, dùng Python 3.11 trở lên. Chỉ cần thư viện chuẩn. Trên Windows có thể dùng `py -3` thay cho `python` nếu máy đã cài Python Launcher và interpreter.
+
+```sh
+python -m cabin_eval --check-gold
+python -m unittest discover -s tests -v
+python -m cabin_eval.nlu
+python -m cabin_eval.nlu --predict "quạt nhẹ đi một nấc"
+python -m cabin_eval.cascade
+```
+
+Lệnh đầu in đường dẫn HTML trong một thư mục mới dưới `runs/`. Mở bằng trình duyệt, chọn V08 rồi nhấn số dòng ở bước `action`. File `results.json` cùng thư mục lưu các phép kiểm, nguồn bằng chứng, quyết định của người duyệt nếu có và SHA-256 của đầu vào. [Xem hợp đồng dữ liệu và cách thay trace](docs/DESIGN.md).
+
+## Kết quả tái lập
+
+| Phép đo | Kết quả | Ý nghĩa |
+|---|---:|---|
+| Chỉ đối chiếu màn hình | Bắt 2/12 ca lỗi | Cho PASS nhầm 10 ca có nhãn FAIL |
+| Kiểm tra trace theo lượt | Bắt 12/12 ca lỗi | Trên cả 22 ca, khớp 7 PASS, 12 FAIL, 3 REVIEW |
+| WER trên transcript mô phỏng có mặt | 4/89 = 4,49% | 20/22 lượt có ASR. Khoảng trắng là ranh giới đơn vị đếm |
+| Router intent TF-IDF | 14/18 đúng, macro-F1 0,806 | 24 câu huấn luyện, 18 câu giữ riêng, 6 intent. Baseline lớp phổ biến đạt 3/18 |
+
+22 ca là các fixture hồi quy có chủ đích, dùng lại 7 câu lệnh để cô lập từng lỗi. 18 câu test của router là một tập khác. Bộ chấm và các fixture được phát triển trong cùng dự án. Khi trích kết quả, hãy giữ nguyên phạm vi dữ liệu tổng hợp này.
+
+## Ba ca nên xem khi phỏng vấn
+
+- **V08** cho thấy màn hình, giọng trả lời và hành động có thể mâu thuẫn.
+- **V17** dừng sau khi có intent. Kết luận REVIEW phản ánh thiếu bằng chứng cho phần còn lại của lượt.
+- **V19** cũng bị cắt nhưng đã ghi được hành động sai. Tool giữ FAIL và trỏ đến dòng đã quan sát.
+  
+Trong lệnh `cascade`, cùng một router nhận hai đầu vào cho mỗi lượt có ASR, lần lượt là câu chuẩn và bản chép lời. Ở V11, “bật” bị nghe thành “tắt” nhưng cả hai đều thuộc `climate.power`. Router có thể đúng intent trong khi phép kiểm từ hành động vẫn phát hiện lỗi.
+
+## Tài liệu
+
+- [Cách ghi CV và demo theo từng vị trí](docs/PORTFOLIO.md)
+- [Mục tiêu và phạm vi](docs/PRD.md) · [Kiến trúc](docs/ARCHITECTURE.md) · [Schema và ví dụ](docs/DESIGN.md)
+- [Quy tắc chấm](docs/RULES.md) · [Kết quả và giới hạn](docs/PROGRESS.md) · [Bước phát triển tiếp](docs/TASKS.md)

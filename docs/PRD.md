@@ -1,0 +1,7 @@
+# Mục tiêu sản phẩm
+
+Người kiểm thử cần xác định một yêu cầu giọng nói hỏng ở khâu nghe, hiểu, thực thi hay phản hồi. Ca sử dụng chính là replay một bộ trace có nhãn sau khi sửa hệ thống, xem lý do chấm và chọn lượt cần nghe lại.
+
+Đầu ra gồm HTML cho người kiểm thử và JSON cho CI. Tiêu chí chấp nhận là truy được dòng bằng chứng khi có sự kiện, duyệt lại được mà giữ kết quả gốc, phân biệt lỗi đã quan sát với trace dở dang, và chạy được ví dụ trên máy không có mạng.
+
+Bản portfolio hiện đánh giá từng lượt từ trace đã chuẩn hóa. Thu âm và đo chất lượng trên thiết bị là giai đoạn tiếp theo.

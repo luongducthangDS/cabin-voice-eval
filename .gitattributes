@@ -1,0 +1,2 @@
+# Preserve exact fixture bytes used by report input hashes.
+*.jsonl -text
