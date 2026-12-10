@@ -4,4 +4,4 @@ Chạy evaluator, bộ kiểm thử tự động và thí nghiệm router trên 
 
 Router đúng 14/18 câu giữ riêng, macro-F1 0,806. Trong các lỗi thực tế của lần chạy này, “cho gió to lên” bị xếp vào chỉnh nhiệt độ, “đây là ca khúc nào” trả unknown. Cả train và test đều nhỏ, tự soạn và cân bằng theo intent. Trên 20 cặp transcript mô phỏng của bộ trace, router đúng intent 20/20 ở cả hai đầu vào. Nhiều lượt dùng lại cùng câu. V11 cho thấy intent đúng vẫn có thể che lỗi đảo hành động.
 
-Đã cấu hình workflow chạy test trên Windows và Linux, sau đó chạy gate so gold. Kết quả hiện có là chạy local. Bản demo chỉ có nguồn sự kiện mô phỏng. Chưa đo WER từ audio, độ trễ, điều khiển trên xe, đánh giá độc lập hay tác động vận hành.
+Đã cấu hình workflow chạy test trên Windows và Linux, sau đó chạy gate so gold. Kết quả hiện có là chạy local. Bộ demo 22 lượt có nguồn sự kiện mô phỏng. Benchmark audio riêng đã chạy Whisper Base trên 36 WAV của 12 người nói, WER 77/96, độ đúng intent 24/36 → 8/36. 19 lượt đầu vào chuyển PASS → FAIL, 2 lượt PASS → REVIEW. Chi tiết ở [báo cáo audio](../benchmarks/vkyc-base/REPORT.md). Còn mở phần thu trong cabin, độ trễ và kiểm tra đáp ứng thực tế của xe.

@@ -1,5 +1,5 @@
 # Phần phát triển tiếp
 
-1. Tự thu âm các câu demo trên thiết bị cá nhân, ghi điều kiện micro, tiếng ồn và tốc độ nói. Giữ riêng người nói giữa tập phát triển và tập kiểm tra.
-2. Chạy một ASR trên bộ audio đó và chuyển bản chép lời sang trace v1. Đo lại WER, coverage và độ nhạy của intent với lỗi ASR.
-3. Nhờ người thứ hai gán nhãn mù cho một tập mới có paraphrase, yêu cầu phủ định, mất tín hiệu và hội thoại nhiều lượt. Báo cáo nhầm lẫn PASS/FAIL/REVIEW trên tập đó.
+1. Bổ sung bản thu trong cabin hoặc qua micro cá nhân, phân tầng theo tiếng ồn, người nói, cách diễn đạt và phủ định. Đợt VKYC có 36 clip và 3 mẫu câu lệnh.
+2. Bổ sung nguồn phản hồi và xác nhận hành động để đối chiếu kết quả test toàn luồng trên thiết bị.
+3. Nhờ người thứ hai gán nhãn mù một tập mới có paraphrase và hội thoại nhiều lượt. Tách tập phát triển trước khi chỉnh router hoặc danh sách từ hành động.

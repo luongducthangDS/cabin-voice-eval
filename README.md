@@ -2,7 +2,11 @@
 
 Bộ kiểm thử offline cho trợ lý giọng nói tiếng Việt trong khoang xe. Nếu người dùng yêu cầu 23 độ, màn hình hiện “Đã đặt 23 độ” nhưng bộ điều khiển nhận 32 độ, một bài test chỉ so câu trả lời sẽ cho qua. Mở ca **V08** trong [báo cáo demo](demo-report/report.html) để xem lệnh thực thi và dòng trace làm căn cứ đánh trượt.
 
-Dự án portfolio độc lập, viết mới bằng Python. Các câu lệnh, hành động mô phỏng, bản chép lời và nhãn demo đều được soạn riêng. Điểm vào là trace sự kiện theo lượt. Âm thanh, đồng hồ và trạng thái vật lý của xe nằm ngoài phép đo này.
+Dự án portfolio độc lập, viết mới bằng Python. Bộ hồi quy 22 lượt dùng trace tự tạo. Thí nghiệm audio riêng chạy Whisper tiếng Việt trên bản ghi công khai của 12 người nói.
+
+## Benchmark audio thật
+
+Trên 36 bản ghi của ba lệnh ngắn, Whisper Base đạt WER 80,2%. Khi thay câu chuẩn bằng transcript ASR, độ đúng intent giảm từ 24/36 xuống 8/36. Trong 24 lượt ban đầu PASS ở khâu đầu vào, 19 chuyển sang FAIL, 2 sang REVIEW và 3 giữ PASS. Ví dụ “tắt điều hòa” bị nghe thành “tắc điều hòa”, giữ đúng intent nhưng mất từ hành động. [Báo cáo và clip cụ thể](benchmarks/vkyc-base/REPORT.md) · [Chạy lại từ WAV](docs/AUDIO.md)
 
 ## Chạy demo
 

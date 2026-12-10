@@ -1,0 +1,72 @@
+{"id": "mo_dieu_hoa-180", "kind": "asr", "value": "Mở đi ngoài."}
+{"id": "mo_dieu_hoa-180", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-096", "kind": "asr", "value": "Má đều hoài!"}
+{"id": "mo_dieu_hoa-096", "kind": "intent", "value": "unknown"}
+{"id": "mo_dieu_hoa-183", "kind": "asr", "value": "Một đi hoài."}
+{"id": "mo_dieu_hoa-183", "kind": "intent", "value": "fan.adjust"}
+{"id": "mo_dieu_hoa-201", "kind": "asr", "value": "Mỡ đi vừa."}
+{"id": "mo_dieu_hoa-201", "kind": "intent", "value": "fan.adjust"}
+{"id": "mo_dieu_hoa-014", "kind": "asr", "value": "Mà đều ho."}
+{"id": "mo_dieu_hoa-014", "kind": "intent", "value": "unknown"}
+{"id": "mo_dieu_hoa-214", "kind": "asr", "value": "mở điều hoài"}
+{"id": "mo_dieu_hoa-214", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-041", "kind": "asr", "value": "mở đều hoa"}
+{"id": "mo_dieu_hoa-041", "kind": "intent", "value": "media.cancel"}
+{"id": "mo_dieu_hoa-165", "kind": "asr", "value": "mơ đều hoa"}
+{"id": "mo_dieu_hoa-165", "kind": "intent", "value": "unknown"}
+{"id": "mo_dieu_hoa-094", "kind": "asr", "value": "Mỡ đi hoài!"}
+{"id": "mo_dieu_hoa-094", "kind": "intent", "value": "fan.adjust"}
+{"id": "mo_dieu_hoa-073", "kind": "asr", "value": "Mở điều hòa"}
+{"id": "mo_dieu_hoa-073", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-091", "kind": "asr", "value": "Mỡ đi hoa!"}
+{"id": "mo_dieu_hoa-091", "kind": "intent", "value": "fan.adjust"}
+{"id": "mo_dieu_hoa-089", "kind": "asr", "value": "Bỡ đều hỏa"}
+{"id": "mo_dieu_hoa-089", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-180", "kind": "asr", "value": "Tất cả đứa."}
+{"id": "tat_dieu_hoa-180", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-096", "kind": "asr", "value": "Bắc điều hòa"}
+{"id": "tat_dieu_hoa-096", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-183", "kind": "asr", "value": "Đặc biệt hồi."}
+{"id": "tat_dieu_hoa-183", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-201", "kind": "asr", "value": "Đặc liua"}
+{"id": "tat_dieu_hoa-201", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-014", "kind": "asr", "value": "Đẹp nhé"}
+{"id": "tat_dieu_hoa-014", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-214", "kind": "asr", "value": "Tắt đi och hôm."}
+{"id": "tat_dieu_hoa-214", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-041", "kind": "asr", "value": "sắp liệu hòa"}
+{"id": "tat_dieu_hoa-041", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-165", "kind": "asr", "value": "Tắt điều hòa"}
+{"id": "tat_dieu_hoa-165", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-094", "kind": "asr", "value": "tắc điều hòa"}
+{"id": "tat_dieu_hoa-094", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-073", "kind": "asr", "value": "Tất đều à!"}
+{"id": "tat_dieu_hoa-073", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-091", "kind": "asr", "value": "ạc đường hả?"}
+{"id": "tat_dieu_hoa-091", "kind": "intent", "value": "unknown"}
+{"id": "tat_dieu_hoa-089", "kind": "asr", "value": "Tạc đứa hoa!"}
+{"id": "tat_dieu_hoa-089", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-180", "kind": "asr", "value": "Đặt nhạc"}
+{"id": "tat_nhac-180", "kind": "intent", "value": "media.cancel"}
+{"id": "tat_nhac-096", "kind": "asr", "value": "Tắc nhẹ!"}
+{"id": "tat_nhac-096", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-183", "kind": "asr", "value": "Đặt nhẹ!"}
+{"id": "tat_nhac-183", "kind": "intent", "value": "climate.temperature"}
+{"id": "tat_nhac-201", "kind": "asr", "value": "Tạc nhé!"}
+{"id": "tat_nhac-201", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-014", "kind": "asr", "value": "tất cả"}
+{"id": "tat_nhac-014", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-214", "kind": "asr", "value": "Tất nhẹ!"}
+{"id": "tat_nhac-214", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-041", "kind": "asr", "value": "Đắc nhẹ!"}
+{"id": "tat_nhac-041", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-165", "kind": "asr", "value": "Đất nhạc!"}
+{"id": "tat_nhac-165", "kind": "intent", "value": "media.cancel"}
+{"id": "tat_nhac-094", "kind": "asr", "value": "Tất nhiên!"}
+{"id": "tat_nhac-094", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-073", "kind": "asr", "value": "Tắt nhạc"}
+{"id": "tat_nhac-073", "kind": "intent", "value": "media.cancel"}
+{"id": "tat_nhac-091", "kind": "asr", "value": "Tạc nhẹ!"}
+{"id": "tat_nhac-091", "kind": "intent", "value": "unknown"}
+{"id": "tat_nhac-089", "kind": "asr", "value": "Đặc nhau!"}
+{"id": "tat_nhac-089", "kind": "intent", "value": "unknown"}
