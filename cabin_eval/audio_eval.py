@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .core import edits, evaluate, tokens
 from .io import load_cases, unique_rows
-from .nlu import DATA, IntentRouter, dataset
+from .nlu import DATA, IntentRouter, TfidfRouter, dataset
 
 
 def score_input(case, text, router):
@@ -57,10 +57,11 @@ def jsonl(path, rows):
     path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
 
 
-def replay(manifest, hypotheses, train, out):
+def replay(manifest, hypotheses, train, out, *, tfidf_only=False):
     cases = load_cases(manifest)
     hyps = unique_rows(hypotheses, lambda r: isinstance(r.get("text"), str))
-    report = measure(cases, hyps, IntentRouter(dataset(train)))
+    router_type = TfidfRouter if tfidf_only else IntentRouter
+    report = measure(cases, hyps, router_type(dataset(train)))
     out.mkdir(parents=True, exist_ok=False)
     (out / "impact.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     for arm, text_col in [("asr", "transcript"), ("clean", "reference")]:
@@ -79,6 +80,7 @@ if __name__ == "__main__":
     p.add_argument("--hypotheses", type=Path, required=True)
     p.add_argument("--train", type=Path, default=DATA / "intent_train.jsonl")
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--tfidf-only", action="store_true", help="Chạy lại baseline trước bản sửa lệnh nhạc")
     args = p.parse_args()
-    report = replay(args.manifest, args.hypotheses, args.train, args.out)
+    report = replay(args.manifest, args.hypotheses, args.train, args.out, tfidf_only=args.tfidf_only)
     print(json.dumps({k: v for k, v in report.items() if k != "rows"}, indent=2))

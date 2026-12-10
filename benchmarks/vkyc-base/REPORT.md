@@ -1,5 +1,21 @@
 # Audio thật làm thay đổi kết quả Cabin Voice Eval thế nào?
 
+## Sau khi sửa router cho lệnh “tắt nhạc”
+
+Chấm lại theo ID trên cùng manifest, transcript Whisper và tiêu chí QC. Router mới nhận diện lệnh trực tiếp “tắt nhạc” và các biến thể lịch sự là `media.pause`, còn “đừng tắt nhạc” và “hủy lệnh tắt nhạc” là `media.cancel`. Các đầu vào khác đi qua router TF-IDF cũ. Bản sửa được thiết kế sau khi thấy lỗi ở bộ này. 12 lượt câu chuẩn “tắt nhạc” cùng dùng một câu của 12 người nói.
+
+| Phép đo trên 36 clip | Trước | Sau |
+|---|---:|---:|
+| Đúng intent với câu chuẩn | 24 | 36 |
+| Đúng intent với transcript ASR | 8 | 9 |
+| PASS / FAIL / REVIEW đầu vào sau ASR | 3 / 31 / 2 | 4 / 30 / 2 |
+
+Chỉ clip `tat_nhac-073` đổi quyết định với transcript thực tế, từ FAIL sang PASS. Whisper ghi đúng “Tắt nhạc”. 11 clip “tắt nhạc” còn lại vẫn FAIL. Kết quả hai nhóm điều hòa giữ nguyên ở từng clip.
+
+Cả 36 ca PASS đầu vào khi dùng câu chuẩn. Khi thay bằng transcript Whisper, **30 ca FAIL** gồm 27 ca sai intent và 3 ca vẫn đúng intent nhưng mất từ “tắt” (`tat_dieu_hoa-096`, `-041`, `-094`). Hai ca khác chuyển sang REVIEW vì lệch hơn nửa số tiếng. WER vẫn là 77/96. Phép so này đo tác động của transcript trong router và bộ chấm hiện tại. [Kết quả 36 cặp sau sửa](router-fix/impact.json)
+
+## Số đo ban đầu với router TF-IDF
+
 Whisper Base Q5_1 đã nhận dạng **36/36 WAV** với tổng thời lượng 74,91 giây. Trên cùng 36 lượt, router đúng intent **24/36 khi đọc câu chuẩn** và **8/36 khi đọc transcript ASR**. Có 16 lượt chuyển từ đúng sang sai, 0 lượt từ sai sang đúng. Trong 24 lượt vượt qua bài test đầu vào với câu chuẩn, ASR làm **19 lượt chuyển sang FAIL** và **2 lượt chuyển sang REVIEW**.
 
 ## Kết quả theo câu

@@ -4,9 +4,9 @@ Thí nghiệm gồm 36 WAV tiếng người thật, lấy từ ba thư mục **r
 
 ## Xem kết quả hoặc chấm lại offline
 
-[Báo cáo theo clip](../benchmarks/vkyc-base/REPORT.md) · [Kết quả máy đọc](../benchmarks/vkyc-base/result/impact.json) · [Transcript Whisper](../benchmarks/vkyc-base/hypotheses.jsonl)
+[Báo cáo theo clip](../benchmarks/vkyc-base/REPORT.md) · [Kết quả máy đọc](../benchmarks/vkyc-base/router-fix/impact.json) · [Transcript Whisper](../benchmarks/vkyc-base/hypotheses.jsonl)
 
-Từ thư mục dự án, lệnh sau chỉ dùng Python 3.11+ và các tệp đã lưu. Có thể so kết quả với `benchmarks/vkyc-base/result/impact.json`.
+Từ thư mục dự án, lệnh sau chỉ dùng Python 3.11+ và các tệp đã lưu. Đối chiếu với `benchmarks/vkyc-base/router-fix/impact.json`. Để tái lập bản trước sửa, thêm `--tfidf-only` vào lệnh đầu và chọn thư mục đầu ra mới, rồi đối chiếu với `benchmarks/vkyc-base/result/impact.json`.
 
 ```sh
 python -m cabin_eval.audio_eval --manifest benchmarks/vkyc-base/manifest.jsonl --hypotheses benchmarks/vkyc-base/hypotheses.jsonl --out runs/replay-audio

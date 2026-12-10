@@ -1,0 +1,988 @@
+{
+  "clips": 36,
+  "empty": 0,
+  "exact": 3,
+  "words": 96,
+  "edits": 77,
+  "wer": 0.8020833333333334,
+  "correct_reference": 36,
+  "correct_asr": 9,
+  "intent_lost": 27,
+  "intent_recovered": 0,
+  "intent_changed": 27,
+  "input_transitions": {
+    "PASS -> REVIEW": 2,
+    "PASS -> FAIL": 30,
+    "PASS -> PASS": 4
+  },
+  "trace_transitions": {
+    "REVIEW -> REVIEW": 6,
+    "REVIEW -> FAIL": 30
+  },
+  "rows": [
+    {
+      "id": "mo_dieu_hoa-180",
+      "reference": "mở điều hòa",
+      "transcript": "Mở đi ngoài.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 2,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "asr_alignment": "REVIEW",
+          "intent": "PASS"
+        },
+        "input_verdict": "REVIEW",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-096",
+      "reference": "mở điều hòa",
+      "transcript": "Má đều hoài!",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-183",
+      "reference": "mở điều hòa",
+      "transcript": "Một đi hoài.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "fan.adjust",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-201",
+      "reference": "mở điều hòa",
+      "transcript": "Mỡ đi vừa.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "fan.adjust",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-014",
+      "reference": "mở điều hòa",
+      "transcript": "Mà đều ho.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-214",
+      "reference": "mở điều hòa",
+      "transcript": "mở điều hoài",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 1,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-041",
+      "reference": "mở điều hòa",
+      "transcript": "mở đều hoa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 2,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "media.cancel",
+        "tests": {
+          "asr": "PASS",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-165",
+      "reference": "mở điều hòa",
+      "transcript": "mơ đều hoa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-094",
+      "reference": "mở điều hòa",
+      "transcript": "Mỡ đi hoài!",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "fan.adjust",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-073",
+      "reference": "mở điều hòa",
+      "transcript": "Mở điều hòa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 0,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-091",
+      "reference": "mở điều hòa",
+      "transcript": "Mỡ đi hoa!",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "fan.adjust",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "mo_dieu_hoa-089",
+      "reference": "mở điều hòa",
+      "transcript": "Bỡ đều hỏa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-180",
+      "reference": "tắt điều hòa",
+      "transcript": "Tất cả đứa.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-096",
+      "reference": "tắt điều hòa",
+      "transcript": "Bắc điều hòa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 1,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "FAIL",
+          "intent": "PASS"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-183",
+      "reference": "tắt điều hòa",
+      "transcript": "Đặc biệt hồi.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-201",
+      "reference": "tắt điều hòa",
+      "transcript": "Đặc liua",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-014",
+      "reference": "tắt điều hòa",
+      "transcript": "Đẹp nhé",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-214",
+      "reference": "tắt điều hòa",
+      "transcript": "Tắt đi och hôm.",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "asr_alignment": "REVIEW",
+          "intent": "PASS"
+        },
+        "input_verdict": "REVIEW",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-041",
+      "reference": "tắt điều hòa",
+      "transcript": "sắp liệu hòa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 2,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "PASS"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-165",
+      "reference": "tắt điều hòa",
+      "transcript": "Tắt điều hòa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 0,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-094",
+      "reference": "tắt điều hòa",
+      "transcript": "tắc điều hòa",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 1,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "FAIL",
+          "intent": "PASS"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-073",
+      "reference": "tắt điều hòa",
+      "transcript": "Tất đều à!",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-091",
+      "reference": "tắt điều hòa",
+      "transcript": "ạc đường hả?",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_dieu_hoa-089",
+      "reference": "tắt điều hòa",
+      "transcript": "Tạc đứa hoa!",
+      "gold": "climate.power",
+      "reference_words": 3,
+      "edits": 3,
+      "clean": {
+        "intent": "climate.power",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-180",
+      "reference": "tắt nhạc",
+      "transcript": "Đặt nhạc",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 1,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "media.cancel",
+        "tests": {
+          "asr": "FAIL",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-096",
+      "reference": "tắt nhạc",
+      "transcript": "Tắc nhẹ!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-183",
+      "reference": "tắt nhạc",
+      "transcript": "Đặt nhẹ!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "climate.temperature",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-201",
+      "reference": "tắt nhạc",
+      "transcript": "Tạc nhé!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-014",
+      "reference": "tắt nhạc",
+      "transcript": "tất cả",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-214",
+      "reference": "tắt nhạc",
+      "transcript": "Tất nhẹ!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-041",
+      "reference": "tắt nhạc",
+      "transcript": "Đắc nhẹ!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-165",
+      "reference": "tắt nhạc",
+      "transcript": "Đất nhạc!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 1,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "media.cancel",
+        "tests": {
+          "asr": "FAIL",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-094",
+      "reference": "tắt nhạc",
+      "transcript": "Tất nhiên!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-073",
+      "reference": "tắt nhạc",
+      "transcript": "Tắt nhạc",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 0,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      }
+    },
+    {
+      "id": "tat_nhac-091",
+      "reference": "tắt nhạc",
+      "transcript": "Tạc nhẹ!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    },
+    {
+      "id": "tat_nhac-089",
+      "reference": "tắt nhạc",
+      "transcript": "Đặc nhau!",
+      "gold": "media.pause",
+      "reference_words": 2,
+      "edits": 2,
+      "clean": {
+        "intent": "media.pause",
+        "tests": {
+          "asr": "PASS",
+          "intent": "PASS"
+        },
+        "input_verdict": "PASS",
+        "trace_verdict": "REVIEW"
+      },
+      "asr": {
+        "intent": "unknown",
+        "tests": {
+          "asr": "FAIL",
+          "asr_alignment": "REVIEW",
+          "intent": "FAIL"
+        },
+        "input_verdict": "FAIL",
+        "trace_verdict": "FAIL"
+      }
+    }
+  ]
+}

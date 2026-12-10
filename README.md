@@ -6,7 +6,7 @@ Dự án portfolio độc lập, viết mới bằng Python. Bộ hồi quy 22 l
 
 ## Benchmark audio thật
 
-Trên 36 bản ghi của ba lệnh ngắn, Whisper Base đạt WER 80,2%. Khi thay câu chuẩn bằng transcript ASR, độ đúng intent giảm từ 24/36 xuống 8/36. Trong 24 lượt ban đầu PASS ở khâu đầu vào, 19 chuyển sang FAIL, 2 sang REVIEW và 3 giữ PASS. Ví dụ “tắt điều hòa” bị nghe thành “tắc điều hòa”, giữ đúng intent nhưng mất từ hành động. [Báo cáo và clip cụ thể](benchmarks/vkyc-base/REPORT.md) · [Chạy lại từ WAV](docs/AUDIO.md)
+Trên 36 bản ghi của ba lệnh ngắn, Whisper Base đạt WER 80,2%. Khi thay câu chuẩn bằng transcript ASR, router sau bản sửa “tắt nhạc” đúng intent 36/36 với câu chuẩn và 9/36 với transcript (trước sửa lần lượt 24 và 8). Kiểm thử đầu vào trên transcript có 4 PASS, 30 FAIL và 2 REVIEW. Ví dụ “tắt điều hòa” bị nghe thành “tắc điều hòa”, giữ đúng intent nhưng mất từ hành động. [Báo cáo và clip cụ thể](benchmarks/vkyc-base/REPORT.md) · [Chạy lại từ WAV](docs/AUDIO.md)
 
 ## Chạy demo
 

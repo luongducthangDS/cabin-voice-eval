@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -27,7 +28,7 @@ def features(sentence):
     return Counter(words + [" ".join(pair) for pair in zip(words, words[1:])])
 
 
-class IntentRouter:
+class TfidfRouter:
     def __init__(self, train):
         term_docs = Counter()
         for text, _ in train:
@@ -52,6 +53,26 @@ class IntentRouter:
                   for label, center in self.centers.items()}
         best = max(sorted(scores), key=scores.get)
         return best if scores[best] > 0 else "unknown"
+
+
+
+# Khớp trọn câu để giữ phạm vi phủ định và bỏ qua lệnh được nhắc trong câu khác.
+_STOP_MUSIC = re.compile(
+    r"(?:(?:bạn|làm ơn|vui lòng) )?"
+    r"(?P<cancel>đừng |không |hủy lệnh |bỏ lệnh )?"
+    r"tắt (?:nhạc|bài hát)(?: đang phát)?"
+    r"(?: (?:đi|nhé|giúp (?:tôi|mình)|được không))?"
+)
+
+
+class IntentRouter(TfidfRouter):
+    def predict(self, text):
+        command = _STOP_MUSIC.fullmatch(" ".join(tokens(text)))
+        if command:
+            intent = "media.cancel" if command["cancel"] else "media.pause"
+            if intent in self.centers:
+                return intent
+        return super().predict(text)
 
 
 def score(train, test):

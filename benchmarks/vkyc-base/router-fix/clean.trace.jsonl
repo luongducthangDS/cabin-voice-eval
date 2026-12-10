@@ -1,0 +1,72 @@
+{"id": "mo_dieu_hoa-180", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-180", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-096", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-096", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-183", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-183", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-201", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-201", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-014", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-014", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-214", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-214", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-041", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-041", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-165", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-165", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-094", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-094", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-073", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-073", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-091", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-091", "kind": "intent", "value": "climate.power"}
+{"id": "mo_dieu_hoa-089", "kind": "asr", "value": "mở điều hòa"}
+{"id": "mo_dieu_hoa-089", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-180", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-180", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-096", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-096", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-183", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-183", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-201", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-201", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-014", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-014", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-214", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-214", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-041", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-041", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-165", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-165", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-094", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-094", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-073", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-073", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-091", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-091", "kind": "intent", "value": "climate.power"}
+{"id": "tat_dieu_hoa-089", "kind": "asr", "value": "tắt điều hòa"}
+{"id": "tat_dieu_hoa-089", "kind": "intent", "value": "climate.power"}
+{"id": "tat_nhac-180", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-180", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-096", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-096", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-183", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-183", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-201", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-201", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-014", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-014", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-214", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-214", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-041", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-041", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-165", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-165", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-094", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-094", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-073", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-073", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-091", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-091", "kind": "intent", "value": "media.pause"}
+{"id": "tat_nhac-089", "kind": "asr", "value": "tắt nhạc"}
+{"id": "tat_nhac-089", "kind": "intent", "value": "media.pause"}
