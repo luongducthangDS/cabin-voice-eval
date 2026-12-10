@@ -15,11 +15,13 @@ def sha(path):
         return hashlib.file_digest(src, "sha256").hexdigest()
 
 
-def transcribe(manifest, cli, model, out):
+def transcribe(manifest, cli, model, out, *, no_timestamps=False):
     cases = load_cases(manifest)
     cli, model = cli.resolve(strict=True), model.resolve(strict=True)
     settings = dict(engine="whisper.cpp", cli_sha256=sha(cli), model_sha256=sha(model),
                     language="vi", threads=4, gpu=False)
+    if no_timestamps:
+        settings["no_timestamps"] = True
     out.mkdir(parents=True, exist_ok=True)
     signature = dict(**settings, manifest_sha256=sha(manifest))
     signature_path = out / "settings.json"
@@ -47,6 +49,8 @@ def transcribe(manifest, cli, model, out):
                 temp = Path(scratch) / "result"
                 cmd = [str(cli), "-m", str(model), "-l", "vi", "-ng", "-t", "4",
                        "-oj", "-of", str(temp), "-f", str(wav)]
+                if no_timestamps:
+                    cmd.append("-nt")
                 proc = subprocess.run(cmd, capture_output=True, timeout=180)
                 if proc.returncode:
                     detail = proc.stderr.decode("utf-8", errors="replace")[-1200:]
@@ -67,5 +71,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("manifest", "cli", "model", "out"):
         p.add_argument("--" + name, type=Path, required=True)
+    p.add_argument("--no-timestamps", action="store_true", help="Tắt timestamp khi giải mã PhoWhisper")
     args = p.parse_args()
-    transcribe(args.manifest, args.cli, args.model, args.out)
+    transcribe(args.manifest, args.cli, args.model, args.out, no_timestamps=args.no_timestamps)

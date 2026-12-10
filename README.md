@@ -8,6 +8,8 @@ Dự án portfolio độc lập, viết mới bằng Python. Bộ hồi quy 22 l
 
 Trên 36 bản ghi của ba lệnh ngắn, Whisper Base đạt WER 80,2%. Khi thay câu chuẩn bằng transcript ASR, router sau bản sửa “tắt nhạc” đúng intent 36/36 với câu chuẩn và 9/36 với transcript (trước sửa lần lượt 24 và 8). Kiểm thử đầu vào trên transcript có 4 PASS, 30 FAIL và 2 REVIEW. Ví dụ “tắt điều hòa” bị nghe thành “tắc điều hòa”, giữ đúng intent nhưng mất từ hành động. [Báo cáo và clip cụ thể](benchmarks/vkyc-base/REPORT.md) · [Chạy lại từ WAV](docs/AUDIO.md)
 
+PhoWhisper Small trên cùng 36 WAV đưa WER xuống 30,2%, nhận đúng 26 intent và chuyển 16/30 ca FAIL cũ sang PASS. Một ca PASS cũ chuyển sang FAIL. [So sánh theo clip và lệnh tái lập](benchmarks/vkyc-phowhisper-small/REPORT.md)
+
 ## Chạy demo
 
 Từ thư mục dự án, dùng Python 3.11 trở lên. Chỉ cần thư viện chuẩn. Trên Windows có thể dùng `py -3` thay cho `python` nếu máy đã cài Python Launcher và interpreter.

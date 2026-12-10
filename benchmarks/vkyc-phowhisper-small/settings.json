@@ -1,0 +1,10 @@
+{
+  "engine": "whisper.cpp",
+  "cli_sha256": "dc1648751878e91acb5cfaa69bd85cff64ede44497a108844ad9d4f106cb14e8",
+  "model_sha256": "c93fb04f6f586de4eb9b82501f371d4b0bdd033e266264a5ab4f787dea25343e",
+  "language": "vi",
+  "threads": 4,
+  "gpu": false,
+  "no_timestamps": true,
+  "manifest_sha256": "969c57fe44b1051d37397b65dcff07672f1bbfa3ba671da633349792f5e81e3e"
+}
