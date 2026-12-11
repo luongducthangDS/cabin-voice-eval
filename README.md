@@ -45,6 +45,8 @@ Trong lệnh `cascade`, cùng một router nhận hai đầu vào cho mỗi lư�
 
 ## Tài liệu
 
+- [Board Jira của dự án](https://cabin-voice-eval.atlassian.net/jira/software/projects/KAN/boards/1) · [Thu WAV trong cabin, kiểm bằng chứng và chấm mù](docs/CABIN.md)
+
 - [Cách ghi CV và demo theo từng vị trí](docs/PORTFOLIO.md)
 - [Mục tiêu và phạm vi](docs/PRD.md) · [Kiến trúc](docs/ARCHITECTURE.md) · [Schema và ví dụ](docs/DESIGN.md)
 - [Quy tắc chấm](docs/RULES.md) · [Kết quả và giới hạn](docs/PROGRESS.md) · [Bước phát triển tiếp](docs/TASKS.md)

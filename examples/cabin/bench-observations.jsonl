@@ -1,0 +1,26 @@
+{"turn_id":"C01","event":"turn.open"}
+{"turn_id":"C01","event":"asr.final","value":"Cho bản nhạc này nghỉ một lát nhé"}
+{"turn_id":"C01","event":"intent.selected","value":"media.pause"}
+{"turn_id":"C01","event":"action.applied","value":"media=paused"}
+{"turn_id":"C01","event":"display.observed","value":"Đã dừng phát nhạc."}
+{"turn_id":"C01","event":"speaker.observed","value":"Đã dừng phát nhạc."}
+{"turn_id":"C01","event":"turn.closed"}
+
+{"turn_id":"C02","event":"turn.open"}
+{"turn_id":"C02","event":"asr.final","value":"Khoan, đừng mở nhạc lại"}
+{"turn_id":"C02","event":"intent.selected","value":"media.cancel"}
+{"turn_id":"C02","event":"display.observed","value":"Đã giữ nhạc ở trạng thái tạm dừng."}
+{"turn_id":"C02","event":"speaker.observed","value":"Đã giữ nhạc ở trạng thái tạm dừng."}
+{"turn_id":"C02","event":"turn.closed"}
+
+{"turn_id":"C03","event":"turn.open"}
+{"turn_id":"C03","event":"asr.final","value":"Trong xe hơi nóng, chỉnh về hai mươi ba độ nhé"}
+{"turn_id":"C03","event":"intent.selected","value":"climate.temperature"}
+{"turn_id":"C03","event":"action.applied","value":"temp=25"}
+{"turn_id":"C03","event":"display.observed","value":"Đã đặt 23 độ."}
+{"turn_id":"C03","event":"speaker.observed","value":"Đã đặt 23 độ."}
+{"turn_id":"C03","event":"turn.closed"}
+
+{"turn_id":"C04","event":"turn.open"}
+{"turn_id":"C04","event":"asr.final","value":"Vậy tăng thêm một độ nữa đi"}
+{"turn_id":"C04","event":"intent.selected","value":"climate.temperature"}
