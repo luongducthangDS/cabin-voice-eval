@@ -2,6 +2,8 @@
 
 ## Chuẩn bị audio · KAN-7
 
+Để thu qua micro Windows, mở `Thu-am-cabin.cmd`. Bộ 18 câu × 2 điều kiện, cách nghe lại và lệnh so hai model nằm trong [phiếu thu KAN-7](THU_AM_KAN7.md). Với bản thu có sẵn, có thể nhập kế hoạch thủ công như dưới đây.
+
 Sao chép `examples/cabin/plan.template.jsonl` vào một thư mục riêng trong `runs/`. Mẫu có bốn lượt và hai mã người nói. Trước khi thu, chốt người nào thuộc dev hay test. Khi thu, ghi mỗi lượt thành một WAV PCM16 mono 16 kHz, điền vị trí micro và tiếng ồn quan sát được vào hai trường đang để trống. Sửa câu tham chiếu theo lời thực sự nghe được. Đặt đường dẫn WAV tương đối với kế hoạch. Dùng mã ẩn danh cho người nói.
 
 ```powershell

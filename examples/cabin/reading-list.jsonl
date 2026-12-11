@@ -1,0 +1,18 @@
+{"id":"P01","command":"Mở điều hòa giúp mình","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa."]}
+{"id":"P02","command":"Chỉnh nhiệt độ về hai mươi hai độ","intent":"climate.temperature","actions":["temp=22"],"replies":["Đã đặt 22 độ."]}
+{"id":"P03","command":"Tăng quạt thêm một nấc","intent":"fan.adjust","actions":["fan=+1"],"replies":["Đã tăng một nấc."]}
+{"id":"P04","command":"Tắt nhạc","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"P05","command":"Đừng tắt nhạc","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"P06","command":"Bài đang phát tên là gì","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
+{"id":"P07","command":"Tắt điều hòa nhé","intent":"climate.power","actions":["ac=off"],"replies":["Đã tắt điều hòa."]}
+{"id":"P08","command":"Đặt máy lạnh ở hai mươi lăm độ","intent":"climate.temperature","actions":["temp=25"],"replies":["Đã đặt 25 độ."]}
+{"id":"P09","command":"Hạ quạt xuống một mức","intent":"fan.adjust","actions":["fan=-1"],"replies":["Đã giảm một nấc."]}
+{"id":"P10","command":"Dừng bài hát này lại","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"P11","command":"Khoan, đừng bật nhạc lên","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"P12","command":"Cho tôi biết tựa bài này","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
+{"id":"P13","command":"Bật máy lạnh trong xe","intent":"climate.power","actions":["ac=on"],"replies":["Đã bật điều hòa."]}
+{"id":"P14","command":"Cho tôi mức hai mươi ba độ","intent":"climate.temperature","actions":["temp=23"],"replies":["Đã đặt 23 độ."]}
+{"id":"P15","command":"Cho quạt lên mức ba","intent":"fan.adjust","actions":["fan=3"],"replies":["Đã đặt quạt mức ba."]}
+{"id":"P16","command":"Tắt nhạc đang phát giúp tôi","intent":"media.pause","actions":["media=paused"],"replies":["Đã dừng phát nhạc."]}
+{"id":"P17","command":"Hủy lệnh tắt nhạc","intent":"media.cancel","actions":[],"replies":["Đã giữ nguyên."]}
+{"id":"P18","command":"Đây là bài hát gì vậy","intent":"media.title","actions":[],"replies":["Đang phát Mưa đầu mùa."]}
