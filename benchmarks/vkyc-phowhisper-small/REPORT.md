@@ -1,6 +1,6 @@
 # PhoWhisper Small so với Whisper Base trên 36 WAV
 
-**16/30 ca FAIL của Whisper Base chuyển thành PASS** với PhoWhisper Small Q5_1. Hai model nhận cùng 36 WAV từ 12 người nói và được chấm bằng router đã sửa ở commit `1115b50`. WER giảm 50 điểm phần trăm. Số intent đúng tăng thêm 17.
+**16/30 ca FAIL của Whisper Base chuyển thành PASS** với PhoWhisper Small Q5_1. Hai model nhận cùng 36 WAV từ 12 người nói và được chấm bằng router đã sửa ở commit `d6322ef`. WER giảm 50 điểm phần trăm. Số intent đúng tăng thêm 17.
 
 | Chỉ số | Whisper Base Q5_1 | PhoWhisper Small Q5_1 |
 |---|---:|---:|

@@ -1,6 +1,6 @@
 # Chạy lại phép so PhoWhisper Small và Whisper Base
 
-Chạy từ thư mục gốc của Cabin Voice Eval. Bộ so sánh ghép theo ID và kiểm tra hash WAV ở cả hai bộ transcript. Nó tính lại hai nhánh bằng cùng router và cùng quy tắc chấm. Cột FAIL → PASS dùng kết quả test **đầu vào** của Whisper Base sau bản sửa router ở commit `1115b50`. File JSON xuất ra chứa cả 36 dòng để tra lời nghe được và quyết định trước, sau.
+Chạy từ thư mục gốc của Cabin Voice Eval. Bộ so sánh ghép theo ID và kiểm tra hash WAV ở cả hai bộ transcript. Nó tính lại hai nhánh bằng cùng router và cùng quy tắc chấm. Cột FAIL → PASS dùng kết quả test **đầu vào** của Whisper Base sau bản sửa router ở commit `d6322ef`. File JSON xuất ra chứa cả 36 dòng để tra lời nghe được và quyết định trước, sau.
 
 ## Chấm lại offline
 

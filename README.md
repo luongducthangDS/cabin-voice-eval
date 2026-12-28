@@ -35,7 +35,7 @@ Lệnh đầu in đường dẫn HTML trong một thư mục mới dưới `runs
 
 22 ca là các fixture hồi quy có chủ đích, dùng lại 7 câu lệnh để cô lập từng lỗi. 18 câu test của router là một tập khác. Bộ chấm và các fixture được phát triển trong cùng dự án. Khi trích kết quả, hãy giữ nguyên phạm vi dữ liệu tổng hợp này.
 
-## Ba ca nên xem khi phỏng vấn
+## Ba ca nên xem
 
 - **V08** cho thấy màn hình, giọng trả lời và hành động có thể mâu thuẫn.
 - **V17** dừng sau khi có intent. Kết luận REVIEW phản ánh thiếu bằng chứng cho phần còn lại của lượt.
@@ -45,8 +45,12 @@ Trong lệnh `cascade`, cùng một router nhận hai đầu vào cho mỗi lư�
 
 ## Tài liệu
 
-- [Board Jira của dự án](https://cabin-voice-eval.atlassian.net/jira/software/projects/KAN/boards/1) · [Thu WAV trong cabin, kiểm bằng chứng và chấm mù](docs/CABIN.md)
+- [Thu WAV trong cabin, kiểm bằng chứng và chấm mù](docs/CABIN.md)
 
-- [Cách ghi CV và demo theo từng vị trí](docs/PORTFOLIO.md)
 - [Mục tiêu và phạm vi](docs/PRD.md) · [Kiến trúc](docs/ARCHITECTURE.md) · [Schema và ví dụ](docs/DESIGN.md)
 - [Quy tắc chấm](docs/RULES.md) · [Kết quả và giới hạn](docs/PROGRESS.md) · [Bước phát triển tiếp](docs/TASKS.md)
+
+## Nguồn dữ liệu và model
+
+- Bản ghi và nhãn lệnh lấy từ [VKYC](https://github.com/nmnhut/vkyc-data) (MPL-2.0). Repo không kèm file âm thanh, chỉ lưu manifest, mã người nói ẩn danh của bộ dữ liệu và transcript do model sinh ra.
+- Nhận dạng giọng nói chạy bằng [whisper.cpp](https://github.com/ggml-org/whisper.cpp) với Whisper Base và [PhoWhisper Small](https://huggingface.co/vinai/PhoWhisper-small).
