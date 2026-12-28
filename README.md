@@ -54,3 +54,7 @@ Trong lệnh `cascade`, cùng một router nhận hai đầu vào cho mỗi lư�
 
 - Bản ghi và nhãn lệnh lấy từ [VKYC](https://github.com/nmnhut/vkyc-data) (MPL-2.0). Repo không kèm file âm thanh, chỉ lưu manifest, mã người nói ẩn danh của bộ dữ liệu và transcript do model sinh ra.
 - Nhận dạng giọng nói chạy bằng [whisper.cpp](https://github.com/ggml-org/whisper.cpp) với Whisper Base và [PhoWhisper Small](https://huggingface.co/vinai/PhoWhisper-small).
+
+## Giấy phép
+
+Code phát hành theo [MIT](LICENSE). Mã bản ghi và nhãn lệnh lấy từ VKYC trong `benchmarks/` giữ giấy phép MPL-2.0 của bộ dữ liệu gốc.
